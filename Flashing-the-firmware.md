@@ -24,7 +24,7 @@ P5 I2C
 Wiring
 ------
 
-![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaconnect.png)
+![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaflash.png)
 
 Build instructions
 ------------------
