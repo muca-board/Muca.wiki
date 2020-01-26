@@ -14,16 +14,17 @@
 * Muca breakout
 * Arduino ( or other dev boards capable of i2c)
 * USB cable
-* Cables
+* Wires
 
 ## Wiring
 
-
-Muca interface works with i2c. Any device capable of i2C communication 
-
+Muca interface works with i2c. Any device capable of i2C communication can communicate with the board.
 
 
 ![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaconnect.png)
+
+On Arduino, the default `SDA` pin is `A4`  and the default `SCL` pin is `A5`.
+The cable connected to the interrupt pin is only needed if `useInterrupt` is set to `true`. 
 
 
 ### Connecting the electrodes
