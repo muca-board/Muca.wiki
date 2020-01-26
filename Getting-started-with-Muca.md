@@ -18,7 +18,11 @@
 
 ## Wiring
 
+To connect the 
 
+
+
+![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaconnect.png)
 
 
 
