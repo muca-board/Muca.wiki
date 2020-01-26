@@ -12,23 +12,30 @@
 ## What you need
 
 * Muca breakout
-* USB cable
 * Arduino ( or other dev boards capable of i2c)
-
+* USB cable
+* Cables
 
 ## Wiring
 
-To connect the 
+
+Muca interface works with i2c. Any device capable of i2C communication 
 
 
 
 ![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaconnect.png)
 
 
+### Connecting the electrodes
+
+You probably already have connected 
+
+The *RX* electrodes 
 
 
 # Software Setup
 
+If you bought a Muca board, then latest firmware is already flashed on the mcu. If you built it yourself, be sure to flash the firmware beforehand. 
 
 
 ## What you need
