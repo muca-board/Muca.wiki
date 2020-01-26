@@ -21,6 +21,10 @@ P5 I2C
 <Enable>
 ```
 
+Wiring
+------
+
+![Muca wiring](https://raw.githubusercontent.com/wiki/muca-board/Muca/Images/mucaconnect.png)
 
 Build instructions
 ------------------
