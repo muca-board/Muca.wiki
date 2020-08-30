@@ -5,7 +5,6 @@
 2. [Software Setup](#software-setup)
 
 ------------------------------
-------------------------------
 
 # Hardware Setup
 
@@ -29,9 +28,10 @@ The cable connected to the interrupt pin is only needed if `useInterrupt` is set
 
 ### Connecting the electrodes
 
-You probably already have connected 
+To connect the electrodes, you need to connect all vertical lines to the TX electrodes (1 to 12), in the correct order. You don't have to connect all the electrodes. For instance, if you have only 6 electrodes, connect from 1 to 6. 
+Do the same thing for the horizontal electrodes, that you can connect to the RX electrodes, from 1 to 21.
 
-The *RX* electrodes 
+Tip: You can solder the thread directly to the pins. If you want a robust prototype, lock them in place with some hot glue or epoxy. 
 
 
 # Software Setup
